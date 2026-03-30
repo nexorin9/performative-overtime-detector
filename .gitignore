@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+logs/
+*.log
+tmp/
+temp/
+
+# Cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Next.js
+.next/
+.nuxt/
+
+# Rust/Cargo
+target/
+
+# Go
+*.exe
+
+# Python
+venv/
+.venv/
+*.egg-info/
+
+# Round metadata (do not publish)
+score.json
+
+# Runtime data
+*.tmp
+*.temp
+data/demo/
+data/output/
+output/

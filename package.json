@@ -1,0 +1,42 @@
+{
+  "name": "performative-overtime-detector",
+  "version": "1.0.0",
+  "description": "读取HIS排班数据和考勤记录，对比实际业务量，自动检测表演性加班现象，生成科室横向比较报告和可信度评分",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "detect": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "vitest",
+    "example": "npm run build && node dist/cli.js detect --scheduling-file data/scheduling.csv --attendance-file data/attendance.csv --volume-file data/volume.csv --output-dir output",
+    "generate-demo": "tsx tools/generate-demo-data.ts"
+  },
+  "keywords": [
+    "healthcare",
+    "hospital",
+    "overtime",
+    "inspection",
+    "analytics"
+  ],
+  "author": "ChaosForge",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.3",
+    "commander": "^11.1.0",
+    "csv-parse": "^5.5.3",
+    "dayjs": "^1.11.10",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  }
+}
